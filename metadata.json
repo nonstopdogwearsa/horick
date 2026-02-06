@@ -1,0 +1,7 @@
+{
+  "name": "Horick - Non-Stop Dogwear Assistant",
+  "description": "A talking dog voice assistant that provides canine-perspective product advice for Non-Stop Dogwear gear.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

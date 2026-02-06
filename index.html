@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horick - Non-Stop Dogwear Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+      body {
+        font-family: 'Outfit', sans-serif;
+        background-color: #0c0c0c;
+        color: #f8fafc;
+        margin: 0;
+        overflow-x: hidden;
+      }
+      .glass {
+        background: rgba(20, 20, 20, 0.8);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 107, 0, 0.2);
+      }
+      .brand-orange {
+        color: #ff6b00;
+      }
+      .brand-bg-orange {
+        background-color: #ff6b00;
+      }
+      .gradient-border {
+        position: relative;
+        border-radius: 1.5rem;
+        background: linear-gradient(135deg, #ff6b00, #ff9d00);
+        padding: 2px;
+      }
+      .gradient-border-content {
+        background: #141414;
+        border-radius: calc(1.5rem - 2px);
+        height: 100%;
+        width: 100%;
+      }
+      @keyframes wag {
+        0%, 100% { transform: rotate(-5deg); }
+        50% { transform: rotate(5deg); }
+      }
+      .wag-animation {
+        animation: wag 0.5s ease-in-out infinite;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
